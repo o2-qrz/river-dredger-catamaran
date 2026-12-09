@@ -1,7 +1,7 @@
 
 
 
-<img src="www42.png" width="20%"><br><br>
+<img src="42.gpn" width="20%"><br><br>
 
 
 
