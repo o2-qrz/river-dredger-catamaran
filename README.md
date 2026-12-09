@@ -1,7 +1,8 @@
 
 
 
-<img src="42.jpg" width="20%"><br><br>
+<img src="42.jpg" width="100%"><br><br>
+
 
 
 
